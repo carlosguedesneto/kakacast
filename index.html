@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KakaCast: sua tela na call do Discord</title>
+<meta name="description" content="Transmita sua tela na call do Discord sem criar conta. Seus amigos clicam no AO VIVO ao lado do seu nome e assistem.">
+<meta name="theme-color" content="#141415">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#inicio"><img src="icon.png" alt="" width="32" height="32">KakaCast</a>
+  <nav><a href="#instalar">Como instalar</a><a href="#antes">Antes de instalar</a></nav>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <h1>Sua tela na call, a um clique dos seus amigos</h1>
+    <p class="lead">O KakaCast põe um ícone na barra do Discord. Você transmite, aparece AO VIVO ao lado do seu nome e quem está na call clica para assistir</p>
+    <div class="actions">
+      <a class="button" href="https://github.com/carlosguedesneto/kakacast/releases/latest/download/KakaCast-Instalador.exe">Baixar para Windows</a>
+      <a class="quiet" href="#instalar">Ver como instala</a>
+    </div>
+    <p class="meta">Para PC com Windows, 99 MB, sem login</p>
+  </section>
+
+  <figure class="app">
+    <div class="calls" aria-hidden="true">
+      <p class="server">Sexta do game</p>
+      <p class="channel">Sala de voz</p>
+      <ul>
+        <li><i style="background:#8a5a44"></i>bia<b>AO VIVO</b></li>
+        <li><i style="background:#4d6470"></i>rafa</li>
+        <li><i style="background:#6d6a45"></i>dudu.exe</li>
+        <li><i style="background:#5d4d63"></i>nanda</li>
+      </ul>
+      <div class="bar"><span></span><span></span><span></span><span class="on"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-6v2h3v2H7v-2h3v-2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm6 3.5v7l6-3.5-6-3.5Z"/></svg></span></div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <p class="now"><b>Ao vivo</b><strong>Tela de bia</strong></p>
+      <div class="screen">
+        <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges">
+          <path fill="#1d1a24" d="M0 0h320v180H0z"/><path fill="#2a2029" d="M0 56h320v124H0z"/><path fill="#3b2529" d="M0 92h320v88H0z"/>
+          <path fill="#e0564f" d="M196 28h32v4h8v4h4v8h4v28h-4v8h-4v4h-8v4h-32v-4h-8v-4h-4v-8h-4V44h4v-8h4v-4h8z"/><path fill="#c9433f" d="M184 68h56v4h-56zM188 78h48v3h-48z"/>
+          <path fill="#241b22" d="M0 108h20v-8h16v-12h16v-8h20v8h12v12h20v8h24v-8h20v-12h24v12h16v12h28v-8h24v-16h20v-8h20v12h20v12h20v72H0z"/>
+          <path fill="#17131a" d="M0 132h36v-8h12v8h60v-12h8v12h72v-8h16v8h44v-16h8v16h64v48H0z"/>
+          <path fill="#4c7a5a" d="M0 152h104v4H0zM136 132h64v4h-64zM232 148h88v4h-88z"/><path fill="#33302f" d="M0 156h104v24H0zM136 136h64v8h-64zM232 152h88v28h-88z"/>
+          <path fill="#f2c14e" d="M148 116h6v8h-6zM164 112h6v8h-6zM180 116h6v8h-6zM260 128h6v8h-6zM276 128h6v8h-6z"/>
+          <path fill="#ededed" d="M76 132h12v8H76z"/><path fill="#d92d30" d="M74 128h16v4H74zM74 140h16v8H74z"/><path fill="#1d1a24" d="M84 134h2v3h-2zM76 148h4v4h-4zM84 148h4v4h-4z"/>
+          <path fill="#ededed" d="M10 10h4v4h-4zM16 10h4v4h-4zM22 10h4v4h-4z"/>
+        </svg>
+      </div>
+      <div class="controls"><span class="stop">Sair</span><span>Ocultar</span><span>Popout</span><span>Cheia</span></div>
+    </div>
+    <figcaption>Exemplo de uma call com o KakaCast</figcaption>
+  </figure>
+
+  <section class="facts">
+    <h2>O que dá para fazer</h2>
+    <dl>
+      <div><dt>Escolher o que mostrar</dt><dd>Tela inteira, uma janela só ou a webcam. Dá para trocar no meio, sem derrubar quem assiste.</dd></div>
+      <div><dt>Ajustar a qualidade</dt><dd>De 720p a 1440p, ou o tamanho original, com até 60 quadros por segundo.</dd></div>
+      <div><dt>Mandar o som do PC</dt><dd>O som do jogo vai junto. O áudio do Discord fica de fora, para ninguém se ouvir de volta.</dd></div>
+      <div><dt>Assistir do seu jeito</dt><dd>Dentro do Discord, em tela cheia ou numa janelinha por cima do jogo.</dd></div>
+    </dl>
+  </section>
+
+  <section id="instalar" class="install">
+    <h2>Como instalar</h2>
+    <ol>
+      <li><h3>Baixe e abra o arquivo</h3><p>Você precisa do Discord instalado no PC. A versão do navegador não serve.</p></li>
+      <li><h3>Passe pelo aviso do Windows</h3><p>O Windows pode dizer que não conhece o programa, porque ele não tem assinatura digital paga. Se você confia em quem te mandou o link, clique em Mais informações e depois em Executar assim mesmo.</p></li>
+      <li><h3>Clique em Instalar</h3><p>O Discord fecha e abre de novo. Se você estiver numa call, vai sair dela.</p></li>
+      <li><h3>Entre na call e clique no ícone vermelho</h3><p>Escolha a tela e clique em Transmitir agora. Para assistir alguém, clique no AO VIVO ao lado do nome da pessoa.</p></li>
+    </ol>
+  </section>
+
+  <section id="antes" class="before">
+    <h2>Antes de instalar</h2>
+    <dl>
+      <div><dt>Todo mundo precisa ter</dt><dd>Só quem instalou o KakaCast e está na mesma call vê o AO VIVO.</dd></div>
+      <div><dt>Ele modifica o Discord</dt><dd>Isso vai contra as regras do Discord, então existe algum risco para a sua conta. O KakaCast não é feito nem aprovado por eles.</dd></div>
+      <div><dt>A conexão é direta entre os PCs</dt><dd>Quem usa o KakaCast na mesma call pode descobrir o seu IP. Use só com gente que você conhece.</dd></div>
+      <div><dt>O ícone sumiu</dt><dd>O Discord se atualizou. Abra o instalador e instale de novo.</dd></div>
+      <div><dt>Quer remover</dt><dd>Abra o instalador e clique em Desinstalar. O Discord volta ao original.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer><span>KakaCast</span><span>Projeto independente, sem ligação com o Discord</span></footer>
+</body>
+</html>
