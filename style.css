@@ -1,3 +1,4 @@
+/* Copyright (c) 2026 carlosguedesneto. Todos os direitos reservados. Veja LICENSE.txt. */
 :root { color-scheme: dark; --deep: #0f0f10; --bg: #141415; --card: #19191b; --raised: #232325; --line: #ededed14; --text: #ededed; --soft: #a1a1a6; --muted: #85858b; --red: #d92d30; --red-text: #ff7a7c; --ease: 150ms cubic-bezier(0.22, 1, 0.36, 1); }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 24px; }
@@ -64,6 +65,7 @@ ol li:last-child::before { background: var(--red); color: #fff; }
 .before dl > div:first-child { padding-top: 0; border-top: 0; }
 .before dd { margin: 0; }
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-top: 128px; padding: 32px 0; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+footer a { text-decoration: underline; text-underline-offset: 3px; }
 
 @media (max-width: 860px) {
   .top nav { gap: 20px; }

@@ -43,8 +43,13 @@ O selo só aparece para quem também instalou o KakaCast e está na mesma call.
 - **Ele modifica o Discord.** Isso vai contra as regras do Discord, então existe algum risco para a sua conta. O KakaCast é um projeto independente, sem ligação com o Discord.
 - **A conexão é direta entre os PCs.** Quem usa o KakaCast na mesma call pode descobrir o seu IP. Use só com gente que você conhece.
 - **Ele usa um serviço público para conectar as pessoas.** Se o PeerJS estiver fora do ar, não dá para começar uma transmissão nova.
+- **Ele se atualiza sozinho.** O KakaCast procura versões novas de hora em hora, baixa e troca quando o Discord abre de novo. Só aceita as assinadas pelo autor.
 
 ## Problemas comuns
 
 - **O ícone sumiu:** o Discord se atualizou. Abra o instalador e instale de novo.
 - **Quero remover:** abra o instalador e clique em **Desinstalar**. O Discord volta ao original.
+
+## Licença
+
+Copyright (c) 2026 carlosguedesneto. Todos os direitos reservados. O uso pessoal é gratuito; copiar, modificar ou redistribuir precisa de autorização. Veja a [licença](LICENSE.txt).

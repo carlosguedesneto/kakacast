@@ -1,0 +1,18 @@
+LICENÇA DO KAKACAST
+
+Copyright (c) 2026 carlosguedesneto. Todos os direitos reservados.
+
+Você pode baixar, instalar e usar o KakaCast de graça, para uso pessoal, e compartilhar o link oficial: https://kakacast.pages.dev
+
+Sem autorização por escrito do autor, você não pode:
+
+1. copiar, modificar ou reaproveitar o código, a interface, o ícone, os textos ou a página do KakaCast;
+2. redistribuir o KakaCast, inteiro ou em partes, por outro endereço ou com outro nome;
+3. vender, alugar ou cobrar pelo KakaCast;
+4. remover ou alterar este aviso de autoria.
+
+O KakaCast é fornecido como está, sem garantia de nenhum tipo. O autor não responde por danos decorrentes do uso, na medida permitida pela lei.
+
+Esta licença não limita direitos que a lei garante a você e não vale para os componentes de terceiros, que seguem as próprias licenças, listadas em LICENCAS-DE-TERCEIROS.txt.
+
+O KakaCast é um projeto independente, sem ligação com o Discord. Discord é marca do seu respectivo dono.
