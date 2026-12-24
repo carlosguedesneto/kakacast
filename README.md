@@ -2,7 +2,7 @@
 
 Transmita sua tela na call do Discord, sem criar conta. O KakaCast põe um ícone vermelho na barra da call: você transmite, o selo **AO VIVO** aparece ao lado do seu nome e quem está na call clica nele para assistir.
 
-**[Baixar para Windows](https://github.com/carlosguedesneto/kakacast/releases/latest/download/KakaCast-Instalador.exe)** (99 MB) ou [abrir a página do KakaCast](https://carlosguedesneto.github.io/kakacast/)
+**[Baixar para Windows](https://github.com/carlosguedesneto/kakacast/releases/latest/download/KakaCast-Instalador.exe)** (menos de 1 MB) ou [abrir a página do KakaCast](https://carlosguedesneto.github.io/kakacast/)
 
 ## O que ele faz
 
