@@ -33,13 +33,14 @@ Transmita sua tela na call do Discord, sem criar conta. O KakaCast põe um ícon
 ## Como usar
 
 1. Entre em uma call e clique no ícone vermelho na barra.
-2. Escolha a tela e clique em **Transmitir agora**.
+2. Escolha a tela e clique em **Transmitir**.
 3. Para assistir alguém, clique no **AO VIVO** ao lado do nome da pessoa.
 
 O selo só aparece para quem também instalou o KakaCast e está na mesma call.
 
 ## Antes de instalar
 
+- **Não funciona no Discord Phoenix.** O Phoenix é o app novo do Discord e não aceita o KakaCast. Se você usa ele, volte para a versão clássica nas configurações do Discord.
 - **Ele modifica o Discord.** Isso vai contra as regras do Discord, então existe algum risco para a sua conta. O KakaCast é um projeto independente, sem ligação com o Discord.
 - **A conexão é direta entre os PCs.** Quem usa o KakaCast na mesma call pode descobrir o seu IP. Use só com gente que você conhece.
 - **Ele usa um serviço público para conectar as pessoas.** Se o PeerJS estiver fora do ar, não dá para começar uma transmissão nova.
