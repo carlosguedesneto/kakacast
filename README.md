@@ -22,7 +22,7 @@ Transmita sua tela na call do Discord, sem criar conta. O KakaCast põe um ícon
 - Vai para tela cheia ou para uma janelinha por cima do jogo
 - Sai da frente sozinho quando você abre outro canal ou o chat
 - Deixa você transmitir e assistir um amigo ao mesmo tempo
-- Aceita um código, para assistir sem estar na mesma call
+- Só funciona para quem está na mesma call: saiu ou trocou de call, a transmissão fecha
 
 ## Como instalar
 
