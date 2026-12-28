@@ -14,7 +14,7 @@ Transmita sua tela na call do Discord, sem criar conta. O KakaCast põe um ícon
 - Manda o som do PC sem o som do Discord, para ninguém ouvir a própria voz de volta
 - Mostra a webcam no canto da transmissão
 - Tem modo jogo, que desliga a prévia para aliviar a placa de vídeo
-- Mostra quantas pessoas estão assistindo e a qualidade real do envio
+- Mostra a foto de quem está assistindo e a qualidade real do envio
 
 **Para assistir**
 
